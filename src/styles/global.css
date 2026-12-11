@@ -1,0 +1,406 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--ink-primary);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-primary);
+  background-color: var(--bg-primary);
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--accent-red);
+  color: #ffffff;
+}
+
+/* Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.container--narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+/* Editorial Typography Utilities */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--accent-red);
+  flex-shrink: 0;
+}
+
+.eyebrow-dot--orange {
+  background-color: var(--accent-orange-bright);
+}
+
+.display-serif {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.editorial-serif {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Buttons & Interactive Controls */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.88rem 1.55rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  border-radius: var(--radius-xs);
+  border: 1px solid transparent;
+  transition: transform var(--transition-fast), background-color var(--transition-fast),
+    border-color var(--transition-fast), color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--primary {
+  background-color: var(--ink-primary);
+  color: var(--bg-primary);
+  border-color: var(--ink-primary);
+}
+
+.btn--primary:hover {
+  background-color: var(--accent-red);
+  border-color: var(--accent-red);
+  color: #ffffff;
+  box-shadow: 0 0 24px rgba(230, 30, 42, 0.28);
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: var(--ink-primary);
+  border-color: var(--border-medium);
+}
+
+.btn--secondary:hover {
+  border-color: var(--ink-primary);
+  background-color: var(--bg-card-elevated);
+}
+
+.btn--accent-dark {
+  background-color: var(--accent-red);
+  color: #ffffff;
+  border-color: var(--accent-red);
+}
+
+.btn--accent-dark:hover {
+  background-color: #c81621;
+  border-color: #c81621;
+  box-shadow: 0 0 24px rgba(230, 30, 42, 0.32);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  border-bottom: 1px solid var(--border-medium);
+  padding-bottom: 0.18rem;
+  transition: color var(--transition-fast), border-color var(--transition-fast),
+    gap var(--transition-fast);
+}
+
+.text-link:hover {
+  color: var(--accent-red);
+  border-color: var(--accent-red);
+  gap: 0.65rem;
+}
+
+/* Sections */
+.chapter-anchor {
+  scroll-margin-top: calc(var(--header-height) + 8px);
+}
+
+.chapter-divider {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.section {
+  position: relative;
+  padding-block: clamp(4.25rem, 7.5vw, 6.75rem);
+}
+
+.section--compact {
+  padding-block: clamp(3rem, 5vw, 4.75rem);
+}
+
+.section--charcoal {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1.75rem;
+  margin-bottom: 2.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-title {
+  margin: 0.65rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+/* Status & Category Pills */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.68rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  border: 1px solid var(--border-medium);
+  color: var(--ink-secondary);
+  background-color: var(--bg-secondary);
+}
+
+.tag--red {
+  border-color: var(--accent-red-border);
+  background-color: var(--accent-red-soft);
+  color: #fda4af;
+}
+
+.tag--orange {
+  border-color: var(--accent-orange-border);
+  background-color: var(--accent-orange-soft);
+  color: #fdba74;
+}
+
+/* Filter Bar & Pills (Shared across Work & Notes) */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 2.25rem;
+}
+
+.filter-pill {
+  padding: 0.55rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-card);
+  color: var(--ink-secondary);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.filter-pill:not(.filter-pill--active):hover {
+  border-color: var(--ink-primary);
+  color: var(--ink-primary);
+}
+
+.filter-pill--active,
+.filter-pill--active:hover {
+  background-color: var(--accent-red);
+  border-color: var(--accent-red);
+  color: #ffffff;
+}
+
+/* Cursor-reactive Spotlight Surface (subtle dark hover glow, no loud gradients) */
+.spotlight-surface {
+  --mx: 50%;
+  --my: 50%;
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at var(--mx) var(--my),
+    rgba(230, 30, 42, 0.08),
+    transparent 65%
+  );
+  transition: opacity var(--transition-med);
+}
+
+.spotlight-surface:hover::before {
+  opacity: 1;
+}
+
+/* Scroll Reveal Utilities */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 560ms var(--ease-editorial), transform 560ms var(--ease-editorial);
+}
+
+.reveal-item--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle Page Entrance */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-enter {
+  animation: fadeUp 240ms var(--ease-editorial) both;
+}
+
+/* Hero Staggered Entrance */
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-stagger {
+  opacity: 0;
+  animation: heroReveal 640ms var(--ease-editorial) forwards;
+}
+
+.hero-stagger--1 {
+  animation-delay: 40ms;
+}
+.hero-stagger--2 {
+  animation-delay: 120ms;
+}
+.hero-stagger--3 {
+  animation-delay: 220ms;
+}
+.hero-stagger--4 {
+  animation-delay: 320ms;
+}
+.hero-stagger--5 {
+  animation-delay: 420ms;
+}
+.hero-stagger--6 {
+  animation-delay: 520ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .page-enter,
+  .hero-stagger {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .spotlight-surface::before {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

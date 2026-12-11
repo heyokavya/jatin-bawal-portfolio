@@ -1,0 +1,47 @@
+:root {
+  /* Dark Editorial Palette: Deep Black, Charcoal, Soft White, Vivid Red, Burnt Orange */
+  --bg-primary: #080808;
+  --bg-secondary: #111111;
+  --bg-card: #0e0e10;
+  --bg-card-elevated: #151518;
+  --bg-card-hover: #18181c;
+
+  --ink-primary: #f4f4f5;
+  --ink-reading: #e4e4e7;
+  --ink-secondary: #a1a1aa;
+  --ink-muted: #71717a;
+
+  /* Controlled Accents */
+  --accent-red: #e61e2a;
+  --accent-red-soft: rgba(230, 30, 42, 0.14);
+  --accent-red-border: rgba(230, 30, 42, 0.36);
+
+  --accent-orange: #ea580c;
+  --accent-orange-bright: #f97316;
+  --accent-orange-soft: rgba(234, 88, 12, 0.14);
+  --accent-orange-border: rgba(234, 88, 12, 0.36);
+
+  /* Editorial Hairlines */
+  --border-subtle: rgba(244, 244, 245, 0.09);
+  --border-medium: rgba(244, 244, 245, 0.16);
+  --border-strong: rgba(244, 244, 245, 0.32);
+
+  /* Preserved Typography */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-editorial: 'Newsreader', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --container-narrow: 820px;
+  --header-height: 76px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-editorial);
+  --transition-med: 320ms var(--ease-editorial);
+}

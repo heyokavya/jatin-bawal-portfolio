@@ -1,0 +1,254 @@
+.about-hero {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.about-hero__title {
+  margin: 0.9rem 0 0;
+  font-size: clamp(2.6rem, 5.2vw, 4.25rem);
+  color: var(--ink-primary);
+}
+
+.about-hero__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-lead-paragraph {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: 1.22rem;
+  line-height: 1.65;
+  color: var(--ink-reading);
+}
+
+.about-identity-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding-top: 0.5rem;
+}
+
+.about-narrative-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.about-narrative-grid--spaced {
+  margin-top: clamp(2.75rem, 5vw, 4rem);
+}
+
+.about-philosophy-head--spaced {
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+  padding-top: clamp(3rem, 5vw, 4rem);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-milestones-wrap {
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+}
+
+.about-block--span {
+  grid-column: 1 / -1;
+}
+
+.about-block {
+  height: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.about-block:hover {
+  border-color: var(--border-medium);
+  background-color: var(--bg-card-elevated);
+}
+
+.about-block__kicker {
+  color: var(--accent-red);
+}
+
+.about-block__title {
+  margin: 0.65rem 0 1.15rem;
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  color: var(--ink-primary);
+}
+
+.about-block__body {
+  margin: 0 0 1rem;
+  color: var(--ink-secondary);
+  font-size: 0.98rem;
+  line-height: 1.74;
+}
+
+.about-block__body:last-child {
+  margin-bottom: 0;
+}
+
+.about-block__split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.about-clusters {
+  padding: 1.5rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-clusters__heading {
+  color: var(--ink-muted);
+}
+
+.about-cluster__label {
+  margin: 0 0 0.55rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.about-cluster__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+/* Philosophy Section */
+.about-philosophy-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: end;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-quote {
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.45;
+  color: var(--accent-orange-bright);
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--accent-red);
+}
+
+.about-philosophy-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-philosophy-row {
+  display: grid;
+  grid-template-columns: 80px 210px 1fr;
+  gap: 1.5rem;
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: baseline;
+}
+
+.about-philosophy-row__num {
+  color: var(--accent-red);
+}
+
+.about-philosophy-row__title {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-primary);
+}
+
+.about-philosophy-row__copy strong {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: 0.45rem;
+  color: var(--ink-primary);
+}
+
+.about-philosophy-row__copy p {
+  margin: 0;
+  color: var(--ink-secondary);
+  max-width: 62ch;
+}
+
+/* Milestones */
+.about-milestones-note {
+  margin: 0;
+  max-width: 38ch;
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+}
+
+.milestones-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.milestone-row {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 1.5rem 2.5rem;
+  padding-block: 1.9rem;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: start;
+}
+
+.milestone-row__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.milestone-row__step {
+  color: var(--ink-muted);
+}
+
+.milestone-row__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--ink-primary);
+}
+
+.milestone-row__desc {
+  margin: 0.55rem 0 0;
+  color: var(--ink-secondary);
+  max-width: 64ch;
+}
+
+.about-cta-bar {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+@media (max-width: 920px) {
+  .about-hero__grid,
+  .about-narrative-grid,
+  .about-block__split,
+  .about-philosophy-head,
+  .about-philosophy-row,
+  .milestone-row {
+    grid-template-columns: 1fr;
+  }
+}
